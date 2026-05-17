@@ -1,0 +1,10 @@
+# test fot cheking 
+name: Test
+on: [push]
+
+jobs:
+ hello:
+  runs-on: ubuntu-latest
+  steps:
+    - name: მოგესალმებით
+      run: echo "არა მუშაობს მართლა"
